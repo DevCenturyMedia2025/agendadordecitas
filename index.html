@@ -17,7 +17,74 @@
             <a href="#">perlfil</a>
     </nav>
 <main>
+<div><h2>primero, selecione una ubicacion</h2>
+<p>elija una sucursal para ver los provedores disponibles </p></div>
+<section>
+    <form role="search">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" 
+        stroke="#8a8a8a" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-search"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" /><path d="M21 21l-6 -6" /></svg>
+        <input type="text" placeholder="Buscar ubicación...">   
 
+    </form>
+<div>
+    <header>
+        <h1>Especialistas en la sucrursal de (Nombre de la sucrursal)</h1>
+        <form role="search">
+            <input type="text" placeholder="Buscar ubicación...">
+    <select name="Especialidad" id="Especialidad-selec">
+        <option value="">--Todas las especialidades --</option>
+        <option value="Especialidad1">Especialidad1</option>
+        <option value="Especialidad2">Especialidad2</option>
+        <option value="Especialidad3">Especialidad3</option>
+        <option value="Especialidad4">Especialidad4</option>
+    </select>
+
+    <select name="" id="pet-select">
+        <option value="">Ordenar por: Disponibilidad</option>
+        <option value ="disponibilidad1">Horario 1</option>
+        <option value ="disponibilidad2">Horario 2</option>
+        <option value ="disponibilidad3">Horario 3</option>
+    </select>
+        </form>
+    </header> 
+    <section>
+        <div>
+            <img src="https://via.placeholder.com/150" alt="Foto del especialista">
+            <h2>Nombre del especialista</h2>
+            <p>Especialidad</p>
+            <p>Disponible esta semana </p>
+            <button>Cancelar selección</button>
+        </div>
+        <div>
+            <form action="Calendar">
+              <div class="Calendar">
+                <div class="header">
+                    <button class="prevBtn">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <div class="monthyear" id="monthyear"></div>
+                    <button class="fa-solid fa-chevron-right"></button>
+           
+                </div>
+                <div class="days"></div>
+                <div class="days">
+                    <div class="day">lun</div>
+                    <div class="day">mar</div>
+                    <div class="day">mié</div>
+                    <div class="day">jue</div>
+                    <div class="day">vie</div>
+                    <div class="day">sáb</div>
+                    <div class="day">dom</div>
+                </div>
+                </div>
+
+              </div>  
+
+            </form>
+        </div>
+    </section>
+</div>
+</section>
  </main>
 <footer>
 </footer>
